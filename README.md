@@ -12,11 +12,11 @@ possible locations and establish a timeline.
 <img width="1474" height="121" alt="Screenshot 2026-12-05 193856" src="https://github.com/user-attachments/assets/b8543553-c2c3-4330-8342-b1c8c8c1db05" />
 
 ## Methodologies Used
--Visual and Reverse Image Search
--EXIF Metadata Extraction
--Event and Geolocation Pivoting
--Social Media OSINT
--Business and Location Research
+- Visual and Reverse Image Search
+- EXIF Metadata Extraction
+- Event and Geolocation Pivoting
+- Social Media OSINT
+- Business and Location Research
 
 ## 2. Reverse Image Search – MotoGP Photograph
 The first image provided was MotoGP.jpg. I uploaded the photograph to Google Images and performed a reverse image search.
@@ -31,9 +31,9 @@ The search results identified the circuit as:
 <img width="1165" height="301" alt="Screenshot 2026-12-05 194337" src="https://github.com/user-attachments/assets/0b79f135-9f23-42c4-959d-6371bea35ef6" />
 ExifTool is used to examine metadata embedded in image files.
 The metadata extracted from the photograph showed:
--Date Taken: 5 October 2025
--Time Taken: 12:33:12
--Image Format: JPEG
+- Date Taken: 5 October 2025
+- Time Taken: 12:33:12
+- Image Format: JPEG
 The timestamp provided a useful clue about when the photograph was captured.
 
 The timestamp provided a useful clue about when the photograph was captured.
@@ -58,9 +58,9 @@ The restaurant was identified in Kuta, Lombok, Indonesia.
 <img width="1177" height="138" alt="Screenshot 2026-12-05 195448" src="https://github.com/user-attachments/assets/545586e6-6df7-4e14-ac5a-69f9c95ecf9b" />
 I used ExifTool again to inspect the metadata of food.jpg.
 The extracted timestamp was:
--Date Taken: 5 October 2025
+- Date Taken: 5 October 2025
 Time Taken: 19:55:30
--Image Format: JPEG
+- Image Format: JPEG
 
 The food photograph was recorded later on the same date as the MotoGP photograph.
 This created a possible chronological connection between the two photographs.
@@ -92,9 +92,9 @@ This provided another public-source lead associated with the event.
  I searched for caves around the area of Surfers Bar.This is an example of geographical pivoting. Geographical pivoting 
  involves using an identified location as a reference point to investigate other nearby landmarks, attractions, or businesses.
 The search results shown in the report included:
--Gua Sumur Lombok
--Monkey Cave Lombok
--Goa Bunur Batu
+- Gua Sumur Lombok
+- Monkey Cave Lombok
+- Goa Bunur Batu
 
 The investigation then focused on Gua Sumur Lombok as a possible lead.
 
@@ -128,20 +128,20 @@ Searches around the identified bar and for cave-related terms identified Gua Sum
 
 ## Key Findings
 
--The MotoGP photograph was identified as being associated with Pertamina Mandalika International Street Circuit.
--The image metadata recorded a date of 5 October 2025, matching the Indonesian GP event weekend.
--Reverse image search identified the food photograph as associated with Cantina Mexicana in Kuta, Lombok.
--The food photograph metadata showed a later timestamp on the same date.
--A public Surfers Bar promotion advertised an event associated with the MotoGP race.
--The promotional material identified Bong Leleh in the DJ lineup.
--Geographical and keyword searches led to Gua Sumur Lombok as another investigative lead.
+- The MotoGP photograph was identified as being associated with Pertamina Mandalika International Street Circuit.
+- The image metadata recorded a date of 5 October 2025, matching the Indonesian GP event weekend.
+- Reverse image search identified the food photograph as associated with Cantina Mexicana in Kuta, Lombok.
+- The food photograph metadata showed a later timestamp on the same date.
+- A public Surfers Bar promotion advertised an event associated with the MotoGP race.
+- The promotional material identified Bong Leleh in the DJ lineup.
+- Geographical and keyword searches led to Gua Sumur Lombok as another investigative lead.
 
 ## Limitations
 
--Reverse image search results may be inaccurate.
--EXIF metadata can be altered or removed.
--Device timezone settings may affect timestamps.
--The report does not establish that the same person captured all photographs.
--Event promotions do not prove attendance.
--Search-result associations do not establish personal relationships.
--The investigation does not confirm a person's actual or current whereabouts.
+- Reverse image search results may be inaccurate.
+- EXIF metadata can be altered or removed.
+- Device timezone settings may affect timestamps.
+- The report does not establish that the same person captured all photographs.
+- Event promotions do not prove attendance.
+- Search-result associations do not establish personal relationships.
+- The investigation does not confirm a person's actual or current whereabouts.
