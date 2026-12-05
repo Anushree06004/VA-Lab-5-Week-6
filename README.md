@@ -1,4 +1,4 @@
-<img width="1096" height="616" alt="Screenshot 2026-12-05 194400" src="https://github.com/user-attachments/assets/0f19074a-88c9-4528-af2f-3e258bf3ee5f" />Lab 5: TryHackMe Exercise OSINT Investigation – Missing Person Challenge
+## Lab 5: TryHackMe Exercise OSINT Investigation – Missing Person Challenge
 - Name: ANUSHREE A/P KUMARA SWAMY (5221525762)
 - Class: L01-B01
 - Room: Missing Person Challenge
